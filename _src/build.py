@@ -20,7 +20,7 @@ PHONE_HREF = "tel:+14027726658"
 PHONE_DISPLAY = "(402) 772-6658"
 PHONE_SCHEMA = "+1-402-772-6658"
 EMAIL = "contact@omaharoofingexperts.com"
-LASTMOD = "2026-11-15"
+LASTMOD = "2026-11-15"  # default; a page can set its own "lastmod"
 GA_ID = "G-D5QE6Q32P3"
 
 DISCLOSURE = (
@@ -127,11 +127,16 @@ PAGES = [
         path="/",
         file="home.html",
         kind="home",
-        title="Omaha Roofing Repair & Replacement | Omaha Roofing Experts",
-        description="Roof leak, storm damage or emergency in Omaha? Call (402) 772-6658 and we'll connect you with a local roofing contractor. Free Omaha roofing guides.",
+        # 11 Dec 2026: GSC 12 Nov-9 Dec, the homepage had 665 views and 0 clicks for
+        # "roof repair company omaha" (80, pos 6.5), "roof repair omaha" (75),
+        # "roof replacement omaha" (67), "roof repairs omaha" (35),
+        # "omaha roof replacement" (16) and "omaha roof replacement company" (14).
+        lastmod="2026-12-11",
+        title="Roof Repair & Roof Replacement Omaha | Omaha Roofing Experts",
+        description="Need roof repair or a roof replacement in Omaha, NE? Call (402) 772-6658 to reach a local roofing contractor for repairs, leaks, hail damage or a new roof.",
         eyebrow="Omaha, Nebraska roofing help",
-        h1="Find a Local Omaha Roofer for Repairs, Leaks and Storm Damage",
-        intro="Omaha Roofing Experts connects Omaha homeowners with local roofing contractors. Tell us what is going on with your roof and we will pass your request to an independent contractor who serves your area.",
+        h1="Roof Repair and Roof Replacement in Omaha, NE",
+        intro="Looking for a roof repair company or a roof replacement contractor in Omaha? Omaha Roofing Experts connects homeowners with independent local roofing contractors. Tell us what is going on with your roof and we will pass your request to a roofer who serves your part of the metro.",
         hero=("roofer-homeowner-house", 1200, "Roofer in a hard hat going over a clipboard with a homeowner outside a house with a ladder on the roof"),
         form=FORM_HOME.format(subject="Omaha Roofing — New lead (home)", next=f"{SITE}/?sent=1#contact"),
         crumbs=[],
@@ -186,11 +191,16 @@ PAGES = [
         file="storm.html",
         kind="service",
         service_name="Storm and hail damage roofing",
-        title="Storm & Hail Damage Roofing Omaha | Omaha Roofing Experts",
-        description="Hail or wind hit your Omaha roof? How to spot real hail damage, what to do before you call your insurer, Nebraska rules on storm contractors, and local help.",
+        # 11 Dec 2026: GSC 12 Nov-9 Dec, 366 views, 0 clicks, avg pos 38:
+        # "hail damage roof repair omaha" (75), "storm damage roof repair omaha" (49),
+        # "storm damage roof repair" (43), "hail damage roof replacement omaha ne" (40),
+        # "wind damage roof repair omaha" (36), "hail damage inspection omaha ne" (16).
+        lastmod="2026-12-11",
+        title="Hail & Storm Damage Roof Repair Omaha | Omaha Roofing Experts",
+        description="Hail, wind or storm damage on your Omaha roof? How a hail damage inspection works, repair vs replacement, insurance steps and a local roofer: (402) 772-6658.",
         eyebrow="Hail and wind damage",
-        h1="Storm and Hail Damage Roofing in Omaha, NE",
-        intro="Hail and high wind are the most common reasons Omaha homeowners need roof work. Here is how to tell whether a storm actually damaged your roof, what to do next, and how to get a local roofer to inspect it.",
+        h1="Hail, Wind and Storm Damage Roof Repair in Omaha, NE",
+        intro="Need hail damage roof repair or storm damage roof repair in Omaha? Hail and high wind are the most common reasons Omaha homeowners need roof work. Here is how to tell whether a storm really damaged your roof, what a hail damage inspection checks, when it means repair or replacement, and how to get a local roofer out to look.",
         hero=("roofer-homeowner-house", 1200, "Roofer in a hard hat going over a clipboard with a homeowner outside a house with a ladder on the roof"),
         form=service_form("Omaha Roofing — Storm damage lead", f"{SITE}/storm-damage-roofing-omaha/?sent=1#contact", "Request inspection"),
         crumbs=[("Storm Damage Roofing", "/storm-damage-roofing-omaha/")],
@@ -212,11 +222,16 @@ PAGES = [
         path="/guides/hail-damage-roof-insurance-claim-omaha/",
         file="guide-hail.html",
         kind="article",
-        title="Hail Damage Roof Insurance Claims in Omaha: Step by Step",
-        description="Step-by-step hail damage roof insurance claims in Omaha: checking damage, deductibles, the adjuster, ACV vs replacement cost and Nebraska contractor law.",
+        # 11 Dec 2026: GSC 12 Nov-9 Dec, 275 views, 0 clicks, avg pos 53:
+        # "hail damage roof repair" (55), "hail roof claim adjuster" (43),
+        # "hail damage roof repair omaha" (37), "storm damage roof insurance claim
+        # omaha" (23), "hail damage roof insurance claim" (21), "roof insurance claim omaha" (15).
+        lastmod="2026-12-11",
+        title="Hail & Storm Damage Roof Insurance Claims in Omaha: Step by Step",
+        description="Filing a hail or storm damage roof insurance claim in Omaha: checking damage, your deductible, meeting the adjuster, ACV vs replacement cost and Nebraska law.",
         eyebrow="Guide",
-        h1="Hail Damage Roof Insurance Claims in Omaha: Step by Step",
-        intro="Hail hit your neighborhood and now you are wondering whether to file a claim. This guide walks through the whole process in order, using guidance from the Nebraska Department of Insurance and the Nebraska statutes that apply to storm repair contracts.",
+        h1="Hail and Storm Damage Roof Insurance Claims in Omaha: Step by Step",
+        intro="Hail hit your neighborhood and now you are wondering whether to file a roof insurance claim. This guide walks through the whole process in order, from checking the damage to meeting the claim adjuster and getting paid, using guidance from the Nebraska Department of Insurance and the Nebraska statutes that apply to storm repair contracts.",
         hero=None,
         form=FORM_HOME.format(subject="Omaha Roofing — Hail claim guide lead", next=f"{SITE}/guides/hail-damage-roof-insurance-claim-omaha/?sent=1#contact"),
         crumbs=[("Guides", "/guides/"), ("Hail Damage Insurance Claims", "/guides/hail-damage-roof-insurance-claim-omaha/")],
@@ -225,11 +240,29 @@ PAGES = [
         path="/guides/roof-replacement-cost-omaha/",
         file="guide-cost.html",
         kind="article",
-        title="Roof Replacement Cost in Omaha (2025-2026 Sourced Figures)",
-        description="What a roof replacement costs in Omaha, using 2025 Cost vs Value data for Omaha and 2026 Nebraska figures, why quotes vary so much, and how to compare bids.",
+        # 11 Dec 2026: rebuilt answer-first for the AI-citation question "How much
+        # does a roof replacement cost in Omaha?" (aeo-2026-12-11). Every figure is
+        # one the page already cited: Cost vs Value 2025 Omaha, This Old House 2026 NE.
+        lastmod="2026-12-11",
+        title="How Much Does a Roof Replacement Cost in Omaha? (2025-2026)",
+        description="Published 2025-2026 figures put an Omaha-area asphalt roof replacement at about $5,800 to $28,000. What drives your price, and how to get a real quote.",
         eyebrow="Guide",
-        h1="Roof Replacement Cost in Omaha",
-        intro="Published roof prices for Omaha range from under $6,000 to over $30,000, and both ends can be right. This guide shows where the numbers come from, what drives the spread, and how to read the quotes you get.",
+        h1="How Much Does a Roof Replacement Cost in Omaha?",
+        intro="Published figures for an Omaha-area roof replacement run from under $6,000 to over $30,000, and both ends can be right. Here is the short answer, where the numbers come from, what drives the spread, and how to read the quotes you get.",
+        faqs=[
+            ("What is the average cost of a new roof in Nebraska?",
+             'This Old House puts the Nebraska statewide average roof replacement at $7,473 (updated 2026), with a range of $5,825 to $19,272 depending on material. That figure is for a typical-size Nebraska home with a medium-pitch roof, so a larger or steeper Omaha roof will usually cost more.'),
+            ("How much does a roof replacement cost per square foot in Omaha?",
+             'This Old House lists asphalt shingles at $4.55 per square foot of roof in Nebraska (2026). The 2025 Cost vs Value report for Omaha works out to about $9.30 per square foot for a large, detailed asphalt tear-off ($27,900 for 3,000 sq ft). Most quotes fall somewhere between, depending on the job.'),
+            ("How much more does a metal roof cost in Omaha?",
+             'In the 2025 Cost vs Value report for Omaha, the metal version of the same roof cost $46,778, against $27,900 for asphalt shingles. That is about 1.7 times as much up front.'),
+            ("Does homeowners insurance pay for a roof replacement in Omaha?",
+             'Insurance may pay for some or all of a replacement if hail or wind damaged the roof, minus your deductible. It does not pay to replace a roof that is simply old. Many policies pay the actual cash value first and the rest after the work is done, usually within 180 days, according to the Nebraska Department of Insurance.'),
+            ("Does a new roof add value to an Omaha home?",
+             'Some, but usually not the full cost. The 2025 Cost vs Value report estimates an asphalt roof replacement in Omaha adds $7,476 in resale value, recouping 26.8% of its $27,900 cost.'),
+            ("How do I get an exact price for my roof?",
+             'Only a roofer who measures your roof can give you a real price. Call (402) 772-6658 or send the form on this page, and we will pass your request to a local Omaha roofing contractor who can inspect the roof and give you a written quote.'),
+        ],
         hero=None,
         form=FORM_HOME.format(subject="Omaha Roofing — Cost guide lead", next=f"{SITE}/guides/roof-replacement-cost-omaha/?sent=1#contact"),
         crumbs=[("Guides", "/guides/"), ("Roof Replacement Cost", "/guides/roof-replacement-cost-omaha/")],
@@ -394,6 +427,9 @@ ORG = {
     "telephone": PHONE_SCHEMA,
     "email": EMAIL,
     "description": "Referral service that connects Omaha-area homeowners with independent local roofing contractors.",
+    # Same cities as the footer. No address: this is a referral site with no
+    # office and no Google Business Profile. No sameAs until real profiles exist.
+    "areaServed": [place(c) for c in AREA],
 }
 WEBSITE = {
     "@type": "WebSite",
@@ -423,7 +459,7 @@ def schema(page):
         "description": page["description"],
         "isPartOf": {"@id": SITE + "/#website"},
         "breadcrumb": {"@id": url + "#breadcrumb"},
-        "dateModified": LASTMOD,
+        "dateModified": page.get("lastmod", LASTMOD),
     }
     graph.append(webpage)
     graph.append(breadcrumb(page))
@@ -459,10 +495,37 @@ def schema(page):
             "author": {"@id": SITE + "/#org"},
             "publisher": {"@id": SITE + "/#org"},
             "datePublished": LASTMOD,
-            "dateModified": LASTMOD,
+            "dateModified": page.get("lastmod", LASTMOD),
             "inLanguage": "en-US",
         })
+    if page.get("faqs"):
+        # The answer text is the visible FAQ text with the tags removed, so the
+        # schema matches what is on the page word for word.
+        graph.append({
+            "@type": "FAQPage",
+            "@id": url + "#faq",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": q,
+                    "acceptedAnswer": {"@type": "Answer", "text": plain(a)},
+                }
+                for q, a in page["faqs"]
+            ],
+        })
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, indent=2, ensure_ascii=False)
+
+
+def plain(fragment):
+    return html.unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
+
+
+def faq_html(page):
+    items = "\n".join(
+        f"    <h3>{e(q)}</h3>\n    <p>{a}</p>" for q, a in page.get("faqs", [])
+    )
+    return f'<h2 id="faq">Frequently asked questions</h2>\n{items}'
+
 
 
 def hero_img(page):
@@ -566,6 +629,9 @@ def contact(page):
 def render(page):
     body = (CONTENT / page["file"]).read_text(encoding="utf-8")
     body = body.replace("{{CTA}}", cta_box())
+    if page.get("faqs"):
+        assert "{{FAQ}}" in body, page["file"] + " has faqs but no {{FAQ}} placeholder"
+        body = body.replace("{{FAQ}}", faq_html(page))
     body = body.replace("{{PHONE}}", f'<a href="{PHONE_HREF}" class="js-phone-inline">{PHONE_DISPLAY}</a>')
     url = abs_url(page["path"])
     preload, img = hero_img(page)
@@ -645,7 +711,7 @@ def render(page):
 
 def sitemap():
     urls = "\n".join(
-        f"  <url>\n    <loc>{abs_url(p['path'])}</loc>\n    <lastmod>{LASTMOD}</lastmod>\n  </url>" for p in PAGES
+        f"  <url>\n    <loc>{abs_url(p['path'])}</loc>\n    <lastmod>{p.get('lastmod', LASTMOD)}</lastmod>\n  </url>" for p in PAGES
     )
     (ROOT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n',
